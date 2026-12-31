@@ -1,3 +1,7 @@
+> **Este repositório foi substituído.** O conteúdo definitivo, organizado por atividade, está em
+> **<https://github.com/mthsrodrigues/F056>**. Esta cópia fica apenas por causa do histórico e dos
+> links já enviados.
+
 # F056 — Atividades práticas
 
 Repositório com as atividades da disciplina **F056 — Tópicos de Física Computacional VI**
